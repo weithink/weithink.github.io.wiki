@@ -1,4 +1,4 @@
-##开心白条接口文档
+## 开心白条接口文档
 > 调用App的jsBridge window对象为  `__SHANGHAIWEICHUANG_KAIXINBT__web2app__`   
 > ### 交互参数类型为字典类型,如果接口名后面（） 中有参数，则是需要参数
 > 传参中的参数列表，均为 data 字典中对应的key 值
